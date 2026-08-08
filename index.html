@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emaar Dubai Stay</title>
+    <meta name="description" content="Luxury hotel booking experience featuring iconic Emaar projects in Dubai." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="brand">Emaar Dubai Stay</div>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#booking">Book</a>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Dubai luxury stays, curated</p>
+          <h1>Book your next escape in the city of iconic landmarks.</h1>
+          <p class="hero-text">
+            Discover premium hotel experiences across Dubai’s most celebrated Emaar destinations,
+            from beachfront elegance to skyline-defining residences.
+          </p>
+          <a class="btn btn-primary" href="#booking">Reserve now</a>
+        </div>
+
+        <div class="hero-card">
+          <h3>Featured stay</h3>
+          <p class="hero-card-title">Address Beach Resort</p>
+          <p>Oceanfront luxury with direct access to Emaar Beachfront and private beach club privileges.</p>
+          <div class="stats">
+            <div>
+              <strong>4.9/5</strong>
+              <span>Guest rating</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Concierge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="projects" class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">Emaar projects in Dubai</p>
+          <h2>Stay close to the city’s most inspiring developments</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="property-card">
+            <h3>Dubai Marina</h3>
+            <p>Stylish waterfront stay with dazzling skyline views and vibrant dining.</p>
+            <span>Luxury apartments • Marina access</span>
+          </article>
+          <article class="property-card">
+            <h3>Downtown Dubai</h3>
+            <p>Experience the heart of the city beside Burj Khalifa and Dubai Mall.</p>
+            <span>Iconic locations • Premium suites</span>
+          </article>
+          <article class="property-card">
+            <h3>Emaar Beachfront</h3>
+            <p>Private beachside living with resort-style amenities and serene sea views.</p>
+            <span>Beachfront • Family-friendly</span>
+          </article>
+          <article class="property-card">
+            <h3>Dubai Hills Estate</h3>
+            <p>Contemporary luxury in a green, master-planned community with golf views.</p>
+            <span>Golf course • Spacious villas</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="booking" class="container section booking-section">
+        <div class="booking-copy">
+          <p class="eyebrow">Reserve your perfect stay</p>
+          <h2>Plan a Dubai escape in minutes</h2>
+          <p>
+            Choose your preferred dates, number of guests, and favorite Emaar destination to begin your booking.
+          </p>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Destination
+            <select id="destination">
+              <option>Address Beach Resort</option>
+              <option>Dubai Marina Suites</option>
+              <option>Downtown Signature Hotel</option>
+              <option>Dubai Hills Luxury Residence</option>
+            </select>
+          </label>
+
+          <label>
+            Check-in
+            <input type="date" id="checkIn" required />
+          </label>
+
+          <label>
+            Check-out
+            <input type="date" id="checkOut" required />
+          </label>
+
+          <label>
+            Guests
+            <input type="number" id="guests" min="1" max="6" value="2" />
+          </label>
+
+          <button class="btn btn-primary" type="submit">Confirm booking</button>
+          <p id="bookingMessage" class="booking-message">Select your dates and we’ll prepare your itinerary.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer id="about" class="footer">
+      <div class="container footer-content">
+        <p>© 2026 Emaar Dubai Stay — Curated Dubai hospitality experiences.</p>
+        <p>Based in Dubai • Premium stays • Seamless booking</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
